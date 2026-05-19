@@ -1,4 +1,6 @@
 🌌 DreamWeaver UI
+
+
 DreamWeaver UI is a sleek, modern, web-based user interface designed to turn text descriptions into stunning visual artwork. Powered by Stable Diffusion XL, it provides an intuitive, high-performance environment for users to seamlessly generate AI art.
 
 ✨ Features
